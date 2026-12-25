@@ -23,5 +23,7 @@ SOFTWARE.
 Note on source corpus attribution:
 The aggregated counts in this repository derive from evaluations on the public
 LAMP corpus (Chakrabarty, Laban, & Wu, arXiv:2409.14509v5,
-https://github.com/salesforce/creativity_eval/tree/main/Writing_Alignment).
+https://github.com/salesforce/creativity_eval/tree/main/Writing_Alignment) and
+the public QE4PE dataset (Sarti et al., 2025, arXiv:2503.03044,
+https://huggingface.co/datasets/gsarti/qe4pe, Apache-2.0).
 No manuscript texts, model responses, or private drafts are distributed here.
