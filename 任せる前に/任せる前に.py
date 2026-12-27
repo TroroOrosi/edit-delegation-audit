@@ -114,6 +114,9 @@ def make(d):
     print(f'記録に使う組 {len(show)}、伏せた組 {len(test)}：{"、".join(test)}\n出題_記録あり.txt と 出題_記録なし.txt を作りました。別々の新しい会話に貼ってください。')
 def count(d):
     P = pairs(d); test, _ = split(P); got = {}; rows = {}; back = []; todo = {}
+    asked = d / '出題_記録なし.txt'  # 「作る」の後で原稿が増減・改名・変更されたら、古い返事を数えない
+    if asked.is_file() and not read(asked).endswith('\n\n'.join(f'=== {n} ===\n{P[n][0]}' for n in test)):
+        sys.exit('「作る」の後で原稿が変わっています。「作る」からやり直し、新しい出題をAIに貼ってください（元に戻せば、今の返事をそのまま数えられます）。')
     # 濁点が分かれたファイル名と、AIが返した見出しを照合する。本文は変えない。
     names = {normalize('NFC', n): n for n in test}
     if len(names) != len(test):
@@ -139,9 +142,9 @@ def count(d):
         for n in test:  # 途中で切れた返事を「消した」と数えない
             if got[kind].get(n) and len(cells(got[kind][n])) < .5 * min(len(cells(x)) for x in P[n]): print(f'{f.name} の {n} は、返事が半分より短いので数えません。途中で切れていないか確かめてください。'); got[kind][n] = ''
     both = [n for n in test if got and all(g.get(n) for g in got.values())]
-    if not both: return
+    if not both: sys.exit(f'数えられる返事がありません（伏せた {len(test)} 組すべて未判定）。上の案内を直してから、もう一度数えてください。')
     if len(got) == 1: print(f'答え_{next(iter(got))}.txt だけで数えます。')
-    if len(both) < len(test): print(f'返事がそろった {"、".join(both)} だけで数えます。')
+    if len(both) < len(test): print(f'未判定 {len(test) - len(both)} 組。返事がそろった {"、".join(both)} だけで数えます。')
     for kind, g in got.items():
         t = [0, 0, 0, 0]
         for n in both:

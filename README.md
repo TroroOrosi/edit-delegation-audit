@@ -8,7 +8,7 @@ No manuscript text, model responses, private drafts, third-party packages, or ne
 
 | Folder | Question & Key Result | Command |
 |---|---|---|
-| [`任せる前に/`](任せる前に/はじめに.md) | 自分の原稿（変更履歴つきWord `.docx` または前後の組6組以上）で、直しの記録を見せたAIに任せると手直しが増えるか減るかを任せる前に手元で確かめる道具。標準ライブラリのみ・送信なし。合計と組別の手直し回数（レーベンシュタイン距離）および残した語の削除箇所を表示。 | `python 任せる前に.py 作る .` → AIへ貼付 → `python 任せる前に.py 数える .`（Macは `python3`） |
+| [`任せる前に/`](任せる前に/はじめに.md) | 自分の原稿（変更履歴つきWord `.docx` または前後の組6組以上）で、直しの記録を見せたAIに任せると手直しが増えるか減るかを任せる前に手元で確かめる道具。標準ライブラリのみ・送信なし。合計と組別の手直し回数（レーベンシュタイン距離）および残した語の削除箇所を表示。 | `任せる前に.py` を原稿のフォルダへ写し、そこで `python 任せる前に.py 作る .` → AIへ貼付 → `python 任せる前に.py 数える .`（Macは `python3`） |
 | [`順序検算/`](順序検算/README.md) | 翻訳者16人（qe4pe）×AI 3社（168回答、欠落0）で、本人の直し記録を見せたAIは同僚の平均（0.382）より本人に近い所を消す（0.507、最良の同僚1人 0.503 とは互角）が、本人の仕上がりまでの手直しは機械訳のまま（222）より増える（275；Gemini 241・Opus 255・GPT 330）。直した順序の追加は +0.93［−1.85, +3.71］で事前基準（千語あたり5語）に届かず打ち切り。 | `cd 順序検算 && python -I reproduce.py`（Macは `python3`） |
 | [`consensus-editing/`](consensus-editing/README.md) | 6回中5回以上が一致した箇所だけ直すと、手直しは機械訳1,000トークンあたり8.13回減り、目標の20回に届きませんでした。変更833件から抽出した40件のうち7件で、評価したAI 2社がともに重大な欠陥を指摘しました。 | `cd consensus-editing && python -I reproduce.py` |
 | [`whole-answer-selection/`](whole-answer-selection/README.md) | 同じ回答から一案を丸ごと選ぶか、機械訳を残すと、手直しは1,000トークンあたり3.92回減りました。この方式で改善する案だけを選べた場合も上限は10.99回です。人の作業時間は未測定です。 | `cd whole-answer-selection && python -I reproduce.py` |
