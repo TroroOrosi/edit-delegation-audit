@@ -1,0 +1,233 @@
+{
+  "verified_prompt_pairs": 21,
+  "table": {
+    "raw_20": {
+      "paragraph": {
+        "estimate": 0.0434,
+        "ci95": [
+          -0.0221,
+          0.1055
+        ],
+        "per_engine": {
+          "opus": 0.0328471,
+          "gemini": 0.0328224,
+          "codex-mid": 0.0644521
+        }
+      },
+      "exact": {
+        "estimate": 0.0398,
+        "ci95": [
+          -0.0212,
+          0.0983
+        ],
+        "per_engine": {
+          "opus": 0.0250196,
+          "gemini": 0.0311098,
+          "codex-mid": 0.0632174
+        }
+      },
+      "bundle": {
+        "estimate": 0.0434,
+        "ci95": [
+          -0.004,
+          0.0887
+        ],
+        "per_engine": {
+          "opus": 0.0328471,
+          "gemini": 0.0328224,
+          "codex-mid": 0.0644521
+        }
+      }
+    },
+    "diff_only": {
+      "paragraph": {
+        "estimate": 0.0535,
+        "ci95": [
+          0.0015,
+          0.1054
+        ],
+        "per_engine": {
+          "opus": -0.008728,
+          "gemini": 0.1136117,
+          "codex-mid": 0.0556597
+        }
+      },
+      "exact": {
+        "estimate": 0.0511,
+        "ci95": [
+          0.0027,
+          0.1036
+        ],
+        "per_engine": {
+          "opus": -0.0150075,
+          "gemini": 0.118401,
+          "codex-mid": 0.0499326
+        }
+      },
+      "bundle": {
+        "estimate": 0.0535,
+        "ci95": [
+          0.0076,
+          0.1037
+        ],
+        "per_engine": {
+          "opus": -0.008728,
+          "gemini": 0.1136117,
+          "codex-mid": 0.0556597
+        }
+      }
+    },
+    "with_reason": {
+      "paragraph": {
+        "estimate": 0.0727,
+        "ci95": [
+          0.0148,
+          0.1355
+        ],
+        "per_engine": {
+          "opus": 0.027677,
+          "gemini": 0.1393653,
+          "codex-mid": 0.0511671
+        }
+      },
+      "exact": {
+        "estimate": 0.0736,
+        "ci95": [
+          0.0146,
+          0.1326
+        ],
+        "per_engine": {
+          "opus": 0.0164969,
+          "gemini": 0.1456097,
+          "codex-mid": 0.0587531
+        }
+      },
+      "bundle": {
+        "estimate": 0.0727,
+        "ci95": [
+          0.0266,
+          0.1206
+        ],
+        "per_engine": {
+          "opus": 0.027677,
+          "gemini": 0.1393653,
+          "codex-mid": 0.0511671
+        }
+      }
+    },
+    "C": {
+      "paragraph": {
+        "estimate": 0.0192,
+        "ci95": [
+          -0.0215,
+          0.06
+        ],
+        "per_engine": {
+          "opus": 0.036405,
+          "gemini": 0.0257536,
+          "codex-mid": -0.0044926
+        }
+      },
+      "exact": {
+        "estimate": 0.0225,
+        "ci95": [
+          -0.0179,
+          0.0655
+        ],
+        "per_engine": {
+          "opus": 0.0315043,
+          "gemini": 0.0272088,
+          "codex-mid": 0.0088205
+        }
+      },
+      "bundle": {
+        "estimate": 0.0192,
+        "ci95": [
+          -0.0319,
+          0.0716
+        ],
+        "per_engine": {
+          "opus": 0.036405,
+          "gemini": 0.0257536,
+          "codex-mid": -0.0044926
+        }
+      }
+    },
+    "E": {
+      "paragraph": {
+        "estimate": 0.0101,
+        "ci95": [
+          -0.0288,
+          0.0523
+        ],
+        "per_engine": {
+          "opus": -0.0415751,
+          "gemini": 0.0807892,
+          "codex-mid": -0.0087924
+        }
+      },
+      "exact": {
+        "estimate": 0.0113,
+        "ci95": [
+          -0.0286,
+          0.0536
+        ],
+        "per_engine": {
+          "opus": -0.040027,
+          "gemini": 0.0872912,
+          "codex-mid": -0.0132848
+        }
+      },
+      "bundle": {
+        "estimate": 0.0101,
+        "ci95": [
+          -0.0291,
+          0.0462
+        ],
+        "per_engine": {
+          "opus": -0.0415751,
+          "gemini": 0.0807892,
+          "codex-mid": -0.0087924
+        }
+      }
+    },
+    "T": {
+      "paragraph": {
+        "estimate": 0.0294,
+        "ci95": [
+          -0.0182,
+          0.0767
+        ],
+        "per_engine": {
+          "opus": -0.0051701,
+          "gemini": 0.1065428,
+          "codex-mid": -0.013285
+        }
+      },
+      "exact": {
+        "estimate": 0.0338,
+        "ci95": [
+          -0.0112,
+          0.0803
+        ],
+        "per_engine": {
+          "opus": -0.0085227,
+          "gemini": 0.1145,
+          "codex-mid": -0.0044643
+        }
+      },
+      "bundle": {
+        "estimate": 0.0294,
+        "ci95": [
+          -0.0207,
+          0.0853
+        ],
+        "per_engine": {
+          "opus": -0.0051701,
+          "gemini": 0.1065428,
+          "codex-mid": -0.013285
+        }
+      }
+    }
+  }
+}
